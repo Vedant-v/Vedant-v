@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vedant Kulkarni — Backend Engineer & Systems Architect</title>
+  <meta name="description" content="Portfolio of Vedant Kulkarni — Backend engineer specializing in scalable, fault-tolerant systems, real-time architecture, and production-grade deployment.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader"><div class="loader-ring"></div></div>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+
+<!-- Glow Orb -->
+<div class="glow-orb"></div>
+
+<!-- Particles -->
+<canvas id="particles"></canvas>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <div class="nav-logo">VK.</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-badge reveal">
+      <span class="dot"></span>
+      Available for opportunities
+    </div>
+    <h1 class="reveal reveal-delay-1">
+      I build <span class="gradient-text" id="typewriter">Scalable Systems</span>
+      <br>that <em>just work.</em>
+    </h1>
+    <p class="subtitle reveal reveal-delay-2">
+      Backend engineer specializing in fault-tolerant systems, real-time architecture, and production-grade deployment. Turning complexity into simplicity.
+    </p>
+    <div class="hero-cta reveal reveal-delay-3">
+      <a href="#projects" class="btn btn-primary">View My Work →</a>
+      <a href="#contact" class="btn btn-outline">Get In Touch</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="section-container">
+    <div class="about-grid">
+      <div class="about-image-wrap reveal">
+        <div class="about-image">
+          <span class="initials">VK</span>
+        </div>
+        <div class="about-decorative"></div>
+      </div>
+      <div>
+        <div class="section-header">
+          <p class="section-label reveal">About Me</p>
+          <h2 class="section-title reveal reveal-delay-1">Crafting systems that<br>scale with purpose</h2>
+        </div>
+        <p class="about-text reveal reveal-delay-2">
+          I'm a backend engineer based in <strong>Vadodara, Gujarat</strong>, passionate about building scalable, fault-tolerant systems. I specialize in real-time architecture and production-grade deployment, with a focus on designing systems that balance technical complexity with operational simplicity.
+        </p>
+        <p class="about-text reveal reveal-delay-3">
+          With a strong foundation in systems-level problem solving — including data flow optimization, service interaction patterns, and automation frameworks — I aim to create backend solutions that are both robust and elegant.
+        </p>
+        <div class="about-location reveal reveal-delay-3">
+          📍 Vadodara, Gujarat, India
+        </div>
+        <div class="about-stats reveal reveal-delay-4">
+          <div class="stat-card">
+            <div class="stat-number" data-count="5" data-suffix="+">0</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-count="8" data-suffix="+">0</div>
+            <div class="stat-label">Technologies</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-count="3" data-suffix="+">0</div>
+            <div class="stat-label">Years Learning</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <div class="section-container">
+    <div class="section-header" style="text-align:center;">
+      <p class="section-label reveal">Technical Arsenal</p>
+      <h2 class="section-title reveal reveal-delay-1">Skills & Technologies</h2>
+      <p class="section-desc reveal reveal-delay-2" style="margin:0 auto;">A curated toolkit for building systems that perform at scale.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-category reveal">
+        <div class="skill-icon">⚡</div>
+        <h3>Languages</h3>
+        <div class="skill-list">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Rust</span>
+          <span class="skill-tag">SQL</span>
+        </div>
+      </div>
+      <div class="skill-category reveal reveal-delay-1">
+        <div class="skill-icon">🧩</div>
+        <h3>Frameworks & Libraries</h3>
+        <div class="skill-list">
+          <span class="skill-tag alt">Django</span>
+          <span class="skill-tag alt">Django REST Framework</span>
+        </div>
+      </div>
+      <div class="skill-category reveal reveal-delay-2">
+        <div class="skill-icon">🗄️</div>
+        <h3>Databases</h3>
+        <div class="skill-list">
+          <span class="skill-tag warn">PostgreSQL</span>
+          <span class="skill-tag warn">Database Design</span>
+          <span class="skill-tag warn">Query Optimization</span>
+        </div>
+      </div>
+      <div class="skill-category reveal reveal-delay-3">
+        <div class="skill-icon">🔧</div>
+        <h3>Tools & Technologies</h3>
+        <div class="skill-list">
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag alt">Real-Time Systems</span>
+          <span class="skill-tag alt">CI/CD Pipelines</span>
+        </div>
+      </div>
+      <div class="skill-category reveal reveal-delay-4">
+        <div class="skill-icon">🏗️</div>
+        <h3>Specializations</h3>
+        <div class="skill-list">
+          <span class="skill-tag warn">Backend Architecture</span>
+          <span class="skill-tag warn">System Design</span>
+          <span class="skill-tag">API Development</span>
+          <span class="skill-tag alt">Scalable Systems</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <div class="section-container">
+    <div class="section-header">
+      <p class="section-label reveal">Featured Work</p>
+      <h2 class="section-title reveal reveal-delay-1">Projects</h2>
+      <p class="section-desc reveal reveal-delay-2">Production-grade systems built with purpose and precision.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <h3 class="timeline-title">LifeLine — Hospital Management System</h3>
+            <span class="timeline-date">Current</span>
+          </div>
+          <p class="timeline-role">Backend Engineer & Systems Architect</p>
+          <ul class="timeline-points">
+            <li>Engineered a production-grade hospital management platform using Django and PostgreSQL with multilingual support for improved accessibility</li>
+            <li>Implemented real-time update mechanisms to ensure data consistency across distributed services</li>
+            <li>Designed scalable backend architecture with focus on fault tolerance and system reliability</li>
+            <li>Built development and deployment pipeline using Docker to maintain consistency between development and production environments</li>
+            <li>Architected service interactions to reduce complexity and improve maintainability for engineering teams</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item reveal reveal-delay-1">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <h3 class="timeline-title">Additional Technical Contributions</h3>
+            <span class="timeline-date">Ongoing</span>
+          </div>
+          <p class="timeline-role">Systems Engineer</p>
+          <ul class="timeline-points">
+            <li>Developed automation frameworks to reduce manual operations and improve deployment efficiency</li>
+            <li>Designed data flow patterns optimized for performance and scalability in high-traffic scenarios</li>
+            <li>Implemented API design patterns focused on intuitive developer experience and system predictability</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="education">
+  <div class="section-container">
+    <div class="section-header" style="text-align:center;">
+      <p class="section-label reveal">Education</p>
+      <h2 class="section-title reveal reveal-delay-1">Academic Background</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <div class="edu-icon">🎓</div>
+        <h3>B.Tech — Computer Engineering</h3>
+        <p class="edu-school">Parul University, Vadodara, Gujarat</p>
+        <p class="edu-date">September 2025 — December 2028</p>
+      </div>
+      <div class="edu-card reveal reveal-delay-1">
+        <div class="edu-icon">📜</div>
+        <h3>Diploma in Computer Engineering</h3>
+        <p class="edu-school">Maharashtra State Board of Technical Education (MSBTE)</p>
+        <p class="edu-date">Completed</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Areas of Interest -->
+<section id="interests">
+  <div class="section-container">
+    <div class="section-header" style="text-align:center;">
+      <p class="section-label reveal">Passions</p>
+      <h2 class="section-title reveal reveal-delay-1">Areas of Interest</h2>
+    </div>
+    <div class="interests-grid">
+      <div class="interest-card reveal">
+        <span class="interest-icon">🏗️</span>
+        <span>Systems Architecture</span>
+      </div>
+      <div class="interest-card reveal reveal-delay-1">
+        <span class="interest-icon">⚡</span>
+        <span>Real-Time Computing</span>
+      </div>
+      <div class="interest-card reveal reveal-delay-2">
+        <span class="interest-icon">🌐</span>
+        <span>Distributed Systems</span>
+      </div>
+      <div class="interest-card reveal reveal-delay-3">
+        <span class="interest-icon">🔗</span>
+        <span>API Design</span>
+      </div>
+      <div class="interest-card reveal reveal-delay-1">
+        <span class="interest-icon">🚀</span>
+        <span>DevOps</span>
+      </div>
+      <div class="interest-card reveal reveal-delay-2">
+        <span class="interest-icon">📦</span>
+        <span>Product Engineering</span>
+      </div>
+      <div class="interest-card reveal reveal-delay-3">
+        <span class="interest-icon">🖥️</span>
+        <span>Human-Computer Interaction</span>
+      </div>
+      <div class="interest-card reveal reveal-delay-4">
+        <span class="interest-icon">💡</span>
+        <span>Technology Philosophy</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="section-container">
+    <div class="section-header" style="text-align:center;">
+      <p class="section-label reveal">Get In Touch</p>
+      <h2 class="section-title reveal reveal-delay-1">Let's build something<br>extraordinary together</h2>
+      <p class="section-desc reveal reveal-delay-2" style="margin:0 auto;">
+        I'm always open to discussing new projects, creative ideas, or opportunities to be part of something great.
+      </p>
+    </div>
+    <div class="contact-content">
+      <div class="contact-info">
+        <a class="contact-item reveal" href="https://linkedin.com/in/vedant-kulkarni-a68857398" target="_blank" rel="noopener">
+          <div class="contact-icon">🔗</div>
+          <div>
+            <div class="contact-label">LinkedIn</div>
+            <div class="contact-value">Vedant Kulkarni</div>
+          </div>
+        </a>
+        <div class="contact-item reveal reveal-delay-1">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Location</div>
+            <div class="contact-value">Vadodara, Gujarat, India</div>
+          </div>
+        </div>
+        <div class="contact-item reveal reveal-delay-2">
+          <div class="contact-icon">💼</div>
+          <div>
+            <div class="contact-label">Status</div>
+            <div class="contact-value">Open to Opportunities</div>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form reveal reveal-delay-2" onsubmit="event.preventDefault(); alert('Thanks for reaching out! I\'ll get back to you soon.');">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p class="footer-text">© 2026 Vedant Kulkarni. Crafted with precision.</p>
+  <div class="footer-links">
+    <a href="https://linkedin.com/in/vedant-kulkarni-a68857398" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="#hero">Back to Top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
