@@ -11,7 +11,7 @@
 <br/>
 
 <!-- PROFILE BADGES -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://https://vedant-kulkarni.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vedant-kulkarni.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vedant-kulkarni-a68857398)
 [![Profile Views](https://komarev.com/ghpvc/?username=Vedant-v&style=for-the-badge&color=06d6a0&label=PROFILE+VIEWS)](https://github.com/Vedant-v)
 
@@ -246,7 +246,7 @@ areas_of_interest:
 
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vedant-kulkarni-a68857398)
 [![Email](https://img.shields.io/badge/Send_Mail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vedantkulkarni.20.000@gmail.com)
-[![Portfolio](https://img.shields.io/badge/View-Portfolio-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://https://vedant-kulkarni.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/View-Portfolio-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vedant-kulkarni.vercel.app/)
 
 <br/>
 
