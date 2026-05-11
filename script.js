@@ -86,3 +86,45 @@ window.addEventListener('scroll',()=>{
     b.style.transform=`translate(${Math.sin(s*.001+i)*30}px,${s*(.03+i*.01)}px) scale(${1+Math.sin(s*.002)*.05})`;
   });
 });
+
+// CONTACT FORM (Web3Forms)
+const contactForm=document.getElementById('contact-form');
+if(contactForm){
+  contactForm.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const btn=document.getElementById('contact-submit-btn');
+    const status=document.getElementById('form-status');
+    const origText=btn.querySelector('span').textContent;
+
+    // Loading state
+    btn.disabled=true;
+    btn.querySelector('span').textContent='Sending...';
+
+    try{
+      const res=await fetch('https://api.web3forms.com/submit',{
+        method:'POST',
+        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body:JSON.stringify(Object.fromEntries(new FormData(contactForm)))
+      });
+      const data=await res.json();
+
+      status.style.display='block';
+      if(data.success){
+        status.textContent='✅ Message sent! I\'ll get back to you soon.';
+        status.style.color='#06d6a0';
+        contactForm.reset();
+      }else{
+        status.textContent='❌ Something went wrong. Please try again.';
+        status.style.color='#f472b6';
+      }
+    }catch{
+      status.style.display='block';
+      status.textContent='❌ Network error. Please try again later.';
+      status.style.color='#f472b6';
+    }
+
+    btn.disabled=false;
+    btn.querySelector('span').textContent=origText;
+    setTimeout(()=>{status.style.display='none'},5000);
+  });
+}
