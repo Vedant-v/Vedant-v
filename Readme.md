@@ -37,8 +37,8 @@ const VEDANT: Engineer = Engineer {
     name:            "Vedant Kulkarni",
     role:            "Backend Engineer & Systems Architect",
     location:        "Vadodara, Gujarat, India 🇮🇳",
-    education:       "B.Tech Computer Engineering @ Parul University",
-    currently:       "Building LifeLine — Hospital Management System",
+    education:       "B.Tech Computer Science with AIML @ Parul University",
+    currently:       "Building SentinelAI: An AI-Powered Security Operations Decision Platform",
     passion:         "Crafting systems that scale with purpose",
 };
 ```
@@ -113,35 +113,6 @@ const VEDANT: Engineer = Engineer {
 
 <br/>
 
-## `> ls projects/` 📂
-
-<div align="center">
-
-<table>
-<tr>
-<td width="100%">
-
-### 🏥 LifeLine — Unified Hospital Management System
-**`Backend Engineer & Systems Architect`** &nbsp; ![Status](https://img.shields.io/badge/Status-Active-06d6a0?style=flat-square)
-
-A production-grade hospital management platform engineered for accessibility and scale.
-
-| Aspect | Details |
-|:---:|:---|
-| 🔨 **Stack** | `Django` `PostgreSQL` `Docker` `REST API` |
-| 🌍 **Multilingual** | Built-in i18n for improved accessibility |
-| ⚡ **Real-Time** | Live update mechanisms for distributed data consistency |
-| 🏗️ **Architecture** | Fault-tolerant, scalable backend with service isolation |
-| 🐳 **DevOps** | Dockerized pipeline — dev/prod environment parity |
-| 🧩 **DX** | Reduced service complexity for engineering team maintainability |
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<br/>
 
 ### 🔬 Additional Technical Contributions
 
